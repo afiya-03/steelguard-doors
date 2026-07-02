@@ -1,0 +1,33 @@
+.section{
+
+padding:100px 0;
+
+}
+
+.text-center{
+
+text-align:center;
+
+}
+
+.btn{
+
+display:inline-block;
+
+padding:15px 35px;
+
+background:#caa35c;
+
+color:#fff;
+
+border-radius:5px;
+
+transition:.4s;
+
+}
+
+.btn:hover{
+
+background:#111;
+
+}

@@ -1,0 +1,17 @@
+{
+  "name": "SteelGuard Doors",
+  "short_name": "SteelGuard",
+  "description": "Premium Steel Doors for Homes, Villas and Commercial Buildings.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f2937",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
